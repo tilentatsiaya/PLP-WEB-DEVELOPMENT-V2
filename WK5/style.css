@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+#main-title {
+    color: #2a7ae2;
+}
+button {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+}
+#output {
+    margin-top: 20px;
+    font-weight: bold;
+}
